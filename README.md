@@ -113,6 +113,7 @@ Command-line utilities, lightweight menu bar apps, and self-hosted transcription
 7. **[AI-Powered-Meeting-Summarizer](https://github.com/AlexisBalayre/AI-Powered-Meeting-Summarizer)** [![GitHub_Stars](https://img.shields.io/github/stars/AlexisBalayre/AI-Powered-Meeting-Summarizer?style=social&color=white)](https://github.com/AlexisBalayre/AI-Powered-Meeting-Summarizer/stargazers) — 🐳 Gradio web interface connecting Whisper transcription with open-source LLM summarization.
 8. **[Ownscribe](https://github.com/paberr/ownscribe)** [![GitHub_Stars](https://img.shields.io/github/stars/paberr/ownscribe?style=social&color=white)](https://github.com/paberr/ownscribe/stargazers) — 💻 CLI-based meeting transcription and diarization pipeline utilizing WhisperX.
 9. **[Summeet](https://github.com/lyzgeorge/summeet)** [![GitHub_Stars](https://img.shields.io/github/stars/lyzgeorge/summeet?style=social&color=white)](https://github.com/lyzgeorge/summeet/stargazers) — 🐧 Full-stack FastAPI + Vue self-hosted meeting assistant for transcribing and summarizing multi-party meetings.
+10. **[ASR Transcriber](https://github.com/Yang-YTY123/asr-transcriber)** [![GitHub_Stars](https://img.shields.io/github/stars/Yang-YTY123/asr-transcriber?style=social&color=white)](https://github.com/Yang-YTY123/asr-transcriber/stargazers) — 🪟 Offline Windows desktop app for meetings and interviews; drag in audio/video, export text and SRT, Qwen3-ASR or faster-whisper.
 
 *Legend: 🍎 macOS \| 🪟 Windows \| 🐧 Linux \| 💻 CLI \| 🐳 Docker. [Back to top](#-awesome-ai-meeting-notes)*
 
