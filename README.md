@@ -114,6 +114,7 @@ Command-line utilities, lightweight menu bar apps, and self-hosted transcription
 8. **[Ownscribe](https://github.com/paberr/ownscribe)** [![GitHub_Stars](https://img.shields.io/github/stars/paberr/ownscribe?style=social&color=white)](https://github.com/paberr/ownscribe/stargazers) — 💻 CLI-based meeting transcription and diarization pipeline utilizing WhisperX.
 9. **[Summeet](https://github.com/lyzgeorge/summeet)** [![GitHub_Stars](https://img.shields.io/github/stars/lyzgeorge/summeet?style=social&color=white)](https://github.com/lyzgeorge/summeet/stargazers) — 🐧 Full-stack FastAPI + Vue self-hosted meeting assistant for transcribing and summarizing multi-party meetings.
 
+10. **[Knovum](https://github.com/madebyzan/knovum)** [![GitHub_Stars](https://img.shields.io/github/stars/madebyzan/knovum?style=social&color=white)](https://github.com/madebyzan/knovum/stargazers) — 🍎 🪟 Local-first knowledge workspace that transcribes recordings with speaker labels on-device, cites every answer back to the exact second, and exports burned-in subtitles and voiceovers. MIT.
 *Legend: 🍎 macOS \| 🪟 Windows \| 🐧 Linux \| 💻 CLI \| 🐳 Docker. [Back to top](#-awesome-ai-meeting-notes)*
 
 ---
