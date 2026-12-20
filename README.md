@@ -74,6 +74,7 @@ The leading commercial platforms in AI transcription, executive meeting minutes,
 | **[Clarity](https://adoptclarity.com/)** 💎 | **Early-Stage Seed** (Bootstrapped / Indie) | **7-day full access free trial** (unlimited macOS native recordings & follow-up drafts) | $20/seat/month (billed monthly or annually) | Founder-led sales calls, instant customer feedback categorization |
 | **[QuillHub](https://quillhub.ai/en/desktop?utm_source=awesome-ai-meeting-notes&utm_medium=directory&utm_campaign=listing)** 🪶 | **Micro-SaaS** (Axevia Labs LLC) | **60 minutes on sign-up + 14-day desktop trial** (full access to system audio recording) | $6.66/month (billed semi-annually at $39.99/6-mo) or $9.99/mo monthly | Local bot-free system audio recording on Mac & Windows, MCP agent API |
 | **[echo99](https://www.echo99.app/)** 🎙️ | **Free, no account** | Free | Bot-free, on-device |
+| **[ReMynd](https://remyndai.com/)** 🧠 | **Indie / Freemium** | Free plan (MCP support on the free plan) | Freemium | macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support |
 
 
 *Prices based on starting paid tiers with annual commitment where available. [Back to top](#-awesome-ai-meeting-notes)*
