@@ -113,6 +113,8 @@ Command-line utilities, lightweight menu bar apps, and self-hosted transcription
 7. **[AI-Powered-Meeting-Summarizer](https://github.com/AlexisBalayre/AI-Powered-Meeting-Summarizer)** [![GitHub_Stars](https://img.shields.io/github/stars/AlexisBalayre/AI-Powered-Meeting-Summarizer?style=social&color=white)](https://github.com/AlexisBalayre/AI-Powered-Meeting-Summarizer/stargazers) — 🐳 Gradio web interface connecting Whisper transcription with open-source LLM summarization.
 8. **[Ownscribe](https://github.com/paberr/ownscribe)** [![GitHub_Stars](https://img.shields.io/github/stars/paberr/ownscribe?style=social&color=white)](https://github.com/paberr/ownscribe/stargazers) — 💻 CLI-based meeting transcription and diarization pipeline utilizing WhisperX.
 9. **[Summeet](https://github.com/lyzgeorge/summeet)** [![GitHub_Stars](https://img.shields.io/github/stars/lyzgeorge/summeet?style=social&color=white)](https://github.com/lyzgeorge/summeet/stargazers) — 🐧 Full-stack FastAPI + Vue self-hosted meeting assistant for transcribing and summarizing multi-party meetings.
+10. **[Kurn](https://github.com/carlosmazzei/Kurn)** [![GitHub_Stars](https://img.shields.io/github/stars/carlosmazzei/Kurn?style=social&color=white)](https://github.com/carlosmazzei/Kurn/stargazers) — iOS/iPadOS meeting recorder with an Apple Watch companion, offering local transcription, speaker diarization, and AI summarization options.
+
 
 *Legend: 🍎 macOS \| 🪟 Windows \| 🐧 Linux \| 💻 CLI \| 🐳 Docker. [Back to top](#-awesome-ai-meeting-notes)*
 
