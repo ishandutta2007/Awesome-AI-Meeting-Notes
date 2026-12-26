@@ -99,6 +99,7 @@ Full control over your audio transcripts and meeting intelligence with 100% data
 8. **[Pensieve](https://github.com/lukasbach/pensieve)** [![GitHub_Stars](https://img.shields.io/github/stars/lukasbach/pensieve?style=social&color=white)](https://github.com/lukasbach/pensieve/stargazers) — 🍎 🪟 Local-only desktop app for effortless meeting transcription, automatic audio indexing, and offline summaries.
 9. **[Murmury](https://github.com/GianlucaBave/murmury)** 🧝 — Live call assistant: local Whisper (MLX) transcription, short answers from your own documents with your own AI key, floating window excluded from screen sharing. 🍎
 10. **[akou](https://github.com/GeiserX/akou)** 📞 — Bot-free call recorder with on-device transcription, speaker labels and timestamped notes; Claude Code or Codex can question a call over MCP. 🍎
+11. **[Açaí](https://github.com/lucas-andrade-barbosa/acai)** 🍇 — Bot-free meeting notes with local Whisper transcription. Notes are written by the AI you connect (ChatGPT, Claude, Gemini or local Ollama). Mac and Linux versions are in testing. 🍎 🪟 🐧
 
 ### 💻 Local Transcription & Dictation Tools
 
